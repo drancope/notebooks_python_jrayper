@@ -1,2 +1,2 @@
 # notebooks_python
-Aquívamos a ir subiendo todos los notebooks
+Aquí vamos a ir subiendo todos los notebooks
